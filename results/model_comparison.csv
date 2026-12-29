@@ -1,0 +1,6 @@
+model,cv_auc,cv_auc_std,roc_auc,pr_auc,accuracy,precision,recall,f1,threshold,params,seconds
+Logistic Regression,0.762599,0.011003,0.75497,0.515231,0.772902,0.488746,0.573152,0.527595,0.581401,"{""C"": 1, ""class_weight"": ""balanced""}",2.8
+KNN,0.768845,0.009837,0.758807,0.523619,0.782913,0.508909,0.538462,0.523269,0.277228,"{""n_neighbors"": 101, ""weights"": ""uniform""}",5.3
+Decision Tree,0.770521,0.005221,0.756291,0.522393,0.778742,0.5,0.55279,0.525072,0.294307,"{""max_depth"": 6, ""min_samples_leaf"": 100}",4.4
+Random Forest,0.787482,0.007833,0.777293,0.558181,0.788754,0.521614,0.546003,0.53353,0.300793,"{""max_depth"": 12, ""min_samples_leaf"": 20}",95.6
+Gradient Boosting,0.786841,0.007669,0.777319,0.555771,0.78258,0.507744,0.568627,0.536464,0.271211,"{""learning_rate"": 0.03, ""max_iter"": 300, ""max_leaf_nodes"": 15}",10.6

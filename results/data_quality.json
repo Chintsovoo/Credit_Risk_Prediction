@@ -1,0 +1,11 @@
+{
+  "raw_rows": 30000,
+  "raw_columns": 25,
+  "missing_in_raw": 0,
+  "duplicates_without_id": 35,
+  "clean_rows": 29965,
+  "undocumented_education": 345,
+  "undocumented_marriage": 54,
+  "default_count": 6630,
+  "default_pct": 22.13
+}
